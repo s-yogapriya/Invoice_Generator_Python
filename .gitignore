@@ -1,0 +1,12 @@
+# Database
+invoice_db.db
+
+# PDFs
+invoice_*.pdf
+
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
